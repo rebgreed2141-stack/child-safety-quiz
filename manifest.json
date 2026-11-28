@@ -1,11 +1,10 @@
 {
-  "id": "./",
+  "id": "/child-safety-quiz/",
   "name": "こども性暴力防止法 確認テスト",
   "short_name": "確認テスト",
-  "start_url": "./index.html",
-  "scope": "./",
+  "start_url": "/child-safety-quiz/",
+  "scope": "/child-safety-quiz/",
   "display": "standalone",
-  "orientation": "landscape",
   "background_color": "#f1f6f5",
   "theme_color": "#176b68",
   "icons": [
