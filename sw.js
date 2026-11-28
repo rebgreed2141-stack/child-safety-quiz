@@ -1,4 +1,4 @@
-const version=new URL(self.location.href).searchParams.get('appver')||'1.0.0';const prefix='child-safety-quiz-'+self.registration.scope+'-';const name=prefix+version+'-pwa3';const assets=['./','./index.html','./style.css','./app.js','./questions.json','./manifest.json','./icon-192.png','./icon-512.png'];
+const version=new URL(self.location.href).searchParams.get('appver')||'1.0.0';const prefix='child-safety-quiz-'+self.registration.scope+'-';const name=prefix+version+'-pwa4';const assets=['./','./index.html','./style.css','./app.js','./questions.json','./manifest.json','./icon-192.png','./icon-512.png'];
 self.addEventListener('install',e=>e.waitUntil(caches.open(name).then(c=>c.addAll(assets.map(a=>new Request(new URL(a,self.registration.scope),{cache:'reload'})))).then(()=>self.skipWaiting())));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith(prefix)&&k!==name)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('message',e=>{if(e.data==='SKIP_WAITING')self.skipWaiting()});
